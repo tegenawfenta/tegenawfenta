@@ -67,12 +67,12 @@ Here are some of the projects I am developing and exploring:
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tegenawfenta604-debug&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tegenawfenta604-debug&layout=compact&theme=tokyonight)
+![Top Languages](https: AMHARIC, ENGLISH-SPEAKING 
 
 ## 🤝 Connect With Me
 
 - 💼 LinkedIn: linkedin.com/in/tegenawfenta
-- 💻 GitHub: [@tegenawfenta604-debug](https://github.com/tegenawfenta604-debug)
+- 💻 GitHub: [@tegenawfenta](https://github.com/tegenawfenta
 - 📧 Email: tegenawfenta604@gmail.com
 - 📍 Location: Gondar, Ethiopia
 
