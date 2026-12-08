@@ -64,15 +64,24 @@ Here are some of the projects I am developing and exploring:
 - 💻 **Personal Portfolio** – Showcasing my skills, projects, and development journey.
 
 ## 📊 GitHub Statistics
-[@tegenawfenta](https://github.com/tegenawfenta
+
+## 📊 GitHub Statistics
+
+[@tegenawfenta](https://github.com/tegenawfenta)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tegenawfenta&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tegenawfenta&layout=compact&theme=tokyonight)
 
 ![Top Languages]: AMHARIC, ENGLISH-SPEAKING 
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: linkedin.com/in/tegenawfenta
-- 💻 GitHub: [@tegenawfenta](https://github.com/tegenawfenta
-- 📧 Email: tegenawfenta604@gmail.com
+## 🤝 Connect With Me
+
+- 💼 LinkedIn: [linkedin.com/in/tegenawfenta](https://linkedin.com/in/tegenawfenta)
+- 💻 GitHub: [@tegenawfenta](https://github.com/tegenawfenta)
+- 📧 Email: [tegenawfenta604@gmail.com](mailto:tegenawfenta604@gmail.com)
 - 📍 Location: Gondar, Ethiopia
 
 ---
