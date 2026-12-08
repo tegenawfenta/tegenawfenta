@@ -64,10 +64,9 @@ Here are some of the projects I am developing and exploring:
 - 💻 **Personal Portfolio** – Showcasing my skills, projects, and development journey.
 
 ## 📊 GitHub Statistics
+[@tegenawfenta](https://github.com/tegenawfenta
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tegenawfenta604-debug&show_icons=true&theme=tokyonight)
-
-![Top Languages](https: AMHARIC, ENGLISH-SPEAKING 
+![Top Languages]: AMHARIC, ENGLISH-SPEAKING 
 
 ## 🤝 Connect With Me
 
