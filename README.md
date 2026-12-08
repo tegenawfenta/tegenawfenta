@@ -72,8 +72,7 @@ Here are some of the projects I am developing and exploring:
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tegenawfenta&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tegenawfenta&layout=compact&theme=tokyonight)
-
-![Top Languages]: ## 🌍 Languages
+[Top  ## 🌍 Languages
 
 - Amharic
 - English
