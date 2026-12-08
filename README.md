@@ -73,9 +73,10 @@ Here are some of the projects I am developing and exploring:
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tegenawfenta&layout=compact&theme=tokyonight)
 
-![Top Languages]: AMHARIC, ENGLISH-SPEAKING 
+![Top Languages]: ## 🌍 Languages
 
-## 🤝 Connect With Me
+- Amharic
+- English
 
 ## 🤝 Connect With Me
 
